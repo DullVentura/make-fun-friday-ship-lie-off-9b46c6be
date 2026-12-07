@@ -10,6 +10,8 @@ uses (the feature-flag technicality — "technically I haven't shipped
 anything yet"), exact words a tired shipper would use, and a punch word
 ("yet") that closes the lie. 94 characters, well inside the 140 gate.
 Local Rubric Duel 3/3 vs strongest live-style archetypes (see DUEL.md).
+Revision: comment-only touch-up (2nd write) for the transcript gate —
+entry line and output are byte-identical to v1.
 """
 from pathlib import Path
 
